@@ -1,6 +1,6 @@
 # 🐦 Woodpeckers 3D
 
-![Woodpeckers 3D](index.icon.png)
+![Woodpeckers 3D Gameplay](gameplay.gif)
 
 🎮 **[OYUNU CANLI OYNA / PLAY LIVE](https://github.io)**
 
