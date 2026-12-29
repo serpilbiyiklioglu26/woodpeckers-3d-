@@ -2,7 +2,7 @@
 
 ![Woodpeckers 3D Gameplay](gameplay.gif)
 
-🎮 **[OYUNU CANLI OYNA / PLAY LIVE](https://github.io)**
+🎮 **[OYUNU CANLI OYNA / PLAY LIVE](https://serpilbiyiklioglu26.github.io/woodpeckers-3d-/)**
 
 ---
 
